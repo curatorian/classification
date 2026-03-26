@@ -1,0 +1,6911 @@
+[
+  {
+    "system": "DDC",
+    "code": "000",
+    "subject": "Ilmu komputer, informasi & karya umum",
+    "description": "Kelas Utama",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "001",
+    "subject": "Pengetahuan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "002",
+    "subject": "Buku",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "003",
+    "subject": "Sistem",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "004",
+    "subject": "Ilmu komputer",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "005",
+    "subject": "Pemrograman komputer, program, & data",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "006",
+    "subject": "Metode komputer khusus",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "007",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "008",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "009",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "010",
+    "subject": "Bibliografi",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "011",
+    "subject": "Bibliografi dan katalog",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "012",
+    "subject": "Bibliografi dan katalog individu",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "013",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "014",
+    "subject": "Karya anonim & pseudonim",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "015",
+    "subject": "Karya dari tempat-tempat tertentu",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "016",
+    "subject": "Karya tentang subjek tertentu",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "017",
+    "subject": "Katalog subjek umum",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "018",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "019",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "020",
+    "subject": "Ilmu perpustakaan & informasi",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "021",
+    "subject": "Hubungan perpustakaan dan arsip",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "022",
+    "subject": "Administrasi bangunan fisik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "023",
+    "subject": "Manajemen personel",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "024",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "025",
+    "subject": "Operasi perpustakaan dan arsip",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "026",
+    "subject": "Perpustakaan dan arsip untuk subjek tertentu",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "027",
+    "subject": "Perpustakaan dan arsip umum",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "028",
+    "subject": "Membaca dan penggunaan media informasi lain",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "029",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "030",
+    "subject": "Ensiklopedia & buku fakta",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "040",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "050",
+    "subject": "Majalah, jurnal & terbitan berseri",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "060",
+    "subject": "Asosiasi, organisasi & museum",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "070",
+    "subject": "Media berita, jurnalisme & penerbitan",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "080",
+    "subject": "Koleksi umum",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "090",
+    "subject": "Naskah & buku langka",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "100",
+    "subject": "Filsafat & psikologi",
+    "description": "Kelas Utama",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "101",
+    "subject": "Teori filsafat",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "102",
+    "subject": "Aneka ragam filsafat",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "103",
+    "subject": "Kamus & ensiklopedia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "104",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "105",
+    "subject": "Terbitan berseri filsafat",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "106",
+    "subject": "Organisasi & manajemen",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "107",
+    "subject": "Pendidikan, penelitian & topik terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "108",
+    "subject": "Kelompok orang",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "109",
+    "subject": "Sejarah dan biografi terkumpul",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "110",
+    "subject": "Metafisika",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "111",
+    "subject": "Ontologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "112",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "113",
+    "subject": "Kosmologi (Filsafat alam)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "114",
+    "subject": "Ruang",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "115",
+    "subject": "Waktu",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "116",
+    "subject": "Perubahan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "117",
+    "subject": "Struktur",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "118",
+    "subject": "Gaya dan energi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "119",
+    "subject": "Angka dan kuantitas",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "120",
+    "subject": "Epistemologi",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "121",
+    "subject": "Epistemologi (Teori pengetahuan)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "122",
+    "subject": "Kausalitas",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "123",
+    "subject": "Determinisme dan indeterminisme",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "124",
+    "subject": "Teleologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "125",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "126",
+    "subject": "Diri sendiri",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "127",
+    "subject": "Tidak sadar dan bawah sadar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "128",
+    "subject": "Umat manusia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "129",
+    "subject": "Asal dan takdir jiwa individu",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "130",
+    "subject": "Parapsikologi & okultisme",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "131",
+    "subject": "Metode parapsikologis dan okultisme",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "132",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "133",
+    "subject": "Topik spesifik dalam parapsikologi & okultisme",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "134",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "135",
+    "subject": "Mimpi dan misteri",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "136",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "137",
+    "subject": "Grafologi ramalan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "138",
+    "subject": "Fisiognomi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "139",
+    "subject": "Frenologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "140",
+    "subject": "Aliran-aliran filsafat",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "141",
+    "subject": "Idealisme dan sistem terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "142",
+    "subject": "Filsafat kritis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "143",
+    "subject": "Bergsonisme dan intuisionisme",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "144",
+    "subject": "Humanisme dan sistem terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "145",
+    "subject": "Sensasionalisme",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "146",
+    "subject": "Naturalisme dan sistem terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "147",
+    "subject": "Panteisme dan sistem terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "148",
+    "subject": "Eklektisisme, liberalisme, & tradisionalisme",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "149",
+    "subject": "Sistem dan doktrin filsafat lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "150",
+    "subject": "Psikologi",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "151",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "152",
+    "subject": "Persepsi, gerakan, emosi & dorongan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "153",
+    "subject": "Proses mental sadar & kecerdasan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "154",
+    "subject": "Keadaan bawah sadar & terubah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "155",
+    "subject": "Psikologi diferensial & perkembangan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "156",
+    "subject": "Psikologi perbandingan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "157",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "158",
+    "subject": "Psikologi terapan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "159",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "160",
+    "subject": "Logika filsafat",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "161",
+    "subject": "Induksi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "162",
+    "subject": "Deduksi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "163",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "164",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "165",
+    "subject": "Kesalahan dan sumber kesalahan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "166",
+    "subject": "Silogisme",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "167",
+    "subject": "Hipotesis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "168",
+    "subject": "Argumen dan persuasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "169",
+    "subject": "Analogi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "170",
+    "subject": "Etika",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "171",
+    "subject": "Sistem etika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "172",
+    "subject": "Etika politik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "173",
+    "subject": "Etika hubungan keluarga",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "174",
+    "subject": "Etika pekerjaan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "175",
+    "subject": "Etika rekreasi & waktu luang",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "176",
+    "subject": "Etika seks & reproduksi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "177",
+    "subject": "Etika hubungan sosial",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "178",
+    "subject": "Etika konsumsi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "179",
+    "subject": "Norma etika lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "180",
+    "subject": "Filsafat kuno, abad pertengahan & timur",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "181",
+    "subject": "Filsafat Timur",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "182",
+    "subject": "Filsafat Yunani pra-Sokratik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "183",
+    "subject": "Filsafat Sofistik, Sokratik, terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "184",
+    "subject": "Filsafat Platonik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "185",
+    "subject": "Filsafat Aristotelian",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "186",
+    "subject": "Filsafat Skeptik dan Neoplatonik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "187",
+    "subject": "Filsafat Epikurean",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "188",
+    "subject": "Filsafat Stoik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "189",
+    "subject": "Filsafat barat abad pertengahan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "190",
+    "subject": "Filsafat barat modern",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "191",
+    "subject": "Filsafat Amerika Serikat dan Kanada",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "192",
+    "subject": "Filsafat Kepulauan Britania",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "193",
+    "subject": "Filsafat Jerman dan Austria",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "194",
+    "subject": "Filsafat Prancis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "195",
+    "subject": "Filsafat Italia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "196",
+    "subject": "Filsafat Spanyol dan Portugal",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "197",
+    "subject": "Filsafat Rusia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "198",
+    "subject": "Filsafat Skandinavia dan Finlandia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "199",
+    "subject": "Filsafat wilayah geografis lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "200",
+    "subject": "Agama",
+    "description": "Kelas Utama",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "201",
+    "subject": "Mitologi keagamaan & teologi sosial",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "202",
+    "subject": "Doktrin",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "203",
+    "subject": "Ibadah umum dan praktik lain",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "204",
+    "subject": "Pengalaman keagamaan, kehidupan, praktik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "205",
+    "subject": "Etika keagamaan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "206",
+    "subject": "Pemimpin dan organisasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "207",
+    "subject": "Misi dan pendidikan keagamaan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "208",
+    "subject": "Sumber",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "209",
+    "subject": "Sekte dan gerakan reformasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "210",
+    "subject": "Filsafat & teori agama",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "211",
+    "subject": "Konsep Tuhan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "212",
+    "subject": "Eksistensi, dapat diketahui & atribut Tuhan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "213",
+    "subject": "Penciptaan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "214",
+    "subject": "Teodisi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "215",
+    "subject": "Ilmu pengetahuan dan agama",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "216",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "217",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "218",
+    "subject": "Umat manusia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "219",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "220",
+    "subject": "Alkitab",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "221",
+    "subject": "Perjanjian Lama (Tanakh)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "222",
+    "subject": "Kitab-kitab sejarah Perjanjian Lama",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "223",
+    "subject": "Kitab-kitab puisi Perjanjian Lama",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "224",
+    "subject": "Kitab-kitab nabi Perjanjian Lama",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "225",
+    "subject": "Perjanjian Baru",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "226",
+    "subject": "Injil dan Kisah Para Rasul",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "227",
+    "subject": "Surat-surat",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "228",
+    "subject": "Wahyu (Apokalips)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "229",
+    "subject": "Apokrifa dan pseudepigrafa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "230",
+    "subject": "Kristen",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "231",
+    "subject": "Tuhan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "232",
+    "subject": "Yesus Kristus dan keluarganya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "233",
+    "subject": "Umat manusia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "234",
+    "subject": "Keselamatan dan kasih karunia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "235",
+    "subject": "Makhluk spiritual",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "236",
+    "subject": "Eskatologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "237",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "238",
+    "subject": "Kredo & katekismus",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "239",
+    "subject": "Apologetika dan polemik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "240",
+    "subject": "Praktik & pengamatan Kristen",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "241",
+    "subject": "Etika Kristen",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "242",
+    "subject": "Literatur devosional",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "243",
+    "subject": "Tulisan evangelistik untuk individu",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "244",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "245",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "246",
+    "subject": "Penggunaan seni dalam Kristen",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "247",
+    "subject": "Perlengkapan gereja dan artikel terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "248",
+    "subject": "Pengalaman, praktik, kehidupan Kristen",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "249",
+    "subject": "Pengamatan Kristen dalam kehidupan keluarga",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "250",
+    "subject": "Praktik pastoral & ordo keagamaan Kristen",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "251",
+    "subject": "Khotbah (Homiletik)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "252",
+    "subject": "Teks khotbah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "253",
+    "subject": "Pekerjaan pastoral (Teologi pastoral)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "254",
+    "subject": "Administrasi gereja lokal",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "255",
+    "subject": "Kongregasi dan ordo keagamaan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "256",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "257",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "258",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "259",
+    "subject": "Perawatan pastoral keluarga & kelompok orang",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "260",
+    "subject": "Organisasi Kristen, pekerjaan sosial & ibadah",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "261",
+    "subject": "Teologi sosial dan hubungan antar-agama",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "262",
+    "subject": "Elesiologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "263",
+    "subject": "Hari, waktu, tempat pengamatan keagamaan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "264",
+    "subject": "Ibadah umum",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "265",
+    "subject": "Sakramen, ritus dan tindakan lain",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "266",
+    "subject": "Misi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "267",
+    "subject": "Asosiasi untuk pekerjaan keagamaan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "268",
+    "subject": "Pendidikan keagamaan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "269",
+    "subject": "Pembaharuan spiritual",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "270",
+    "subject": "Sejarah Kristen",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "271",
+    "subject": "Ordo keagamaan dalam sejarah gereja",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "272",
+    "subject": "Penganiayaan dalam sejarah gereja umum",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "273",
+    "subject": "Kontroversi doktrinal & bidah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "274",
+    "subject": "Sejarah Kristen di Eropa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "275",
+    "subject": "Sejarah Kristen di Asia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "276",
+    "subject": "Sejarah Kristen di Afrika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "277",
+    "subject": "Sejarah Kristen di Amerika Utara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "278",
+    "subject": "Sejarah Kristen di Amerika Selatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "279",
+    "subject": "Sejarah Kristen di wilayah lain",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "280",
+    "subject": "Denominasi Kristen",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "281",
+    "subject": "Gereja awal dan gereja-gereja Timur",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "282",
+    "subject": "Gereja Katolik Roma",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "283",
+    "subject": "Gereja Anglikan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "284",
+    "subject": "Protestan dari asal Benua Eropa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "285",
+    "subject": "Presbyterian, Reformasi & Kongregasional",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "286",
+    "subject": "Baptis, Restorasi & Adventis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "287",
+    "subject": "Metodis dan gereja terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "288",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "289",
+    "subject": "Denominasi dan sekte lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "290",
+    "subject": "Agama-agama lain",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "291",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "292",
+    "subject": "Agama klasik (agama Yunani & Romawi)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "293",
+    "subject": "Agama Jermanik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "294",
+    "subject": "Agama-agama dari asal India",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "295",
+    "subject": "Zoroastrianisme (Mazdaisme, Parseeisme)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "296",
+    "subject": "Yahudi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "297",
+    "subject": "Islam, Babi & Bahai",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "298",
+    "subject": "(Nomor opsional)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "299",
+    "subject": "Agama-agama yang tidak tercakup di tempat lain",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "300",
+    "subject": "Ilmu-ilmu sosial",
+    "description": "Kelas Utama",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "301",
+    "subject": "Sosiologi dan antropologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "302",
+    "subject": "Interaksi sosial",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "303",
+    "subject": "Proses sosial",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "304",
+    "subject": "Faktor yang mempengaruhi perilaku sosial",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "305",
+    "subject": "Kelompok orang",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "306",
+    "subject": "Budaya dan institusi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "307",
+    "subject": "Komunitas",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "308",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "309",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "310",
+    "subject": "Statistik",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "311",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "312",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "313",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "314",
+    "subject": "Statistik umum Eropa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "315",
+    "subject": "Statistik umum Asia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "316",
+    "subject": "Statistik umum Afrika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "317",
+    "subject": "Statistik umum Amerika Utara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "318",
+    "subject": "Statistik umum Amerika Selatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "319",
+    "subject": "Statistik umum wilayah lain",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "320",
+    "subject": "Ilmu politik",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "321",
+    "subject": "Sistem pemerintahan dan negara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "322",
+    "subject": "Hubungan negara dengan kelompok terorganisir",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "323",
+    "subject": "Hak sipil dan politik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "324",
+    "subject": "Proses politik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "325",
+    "subject": "Migrasi internasional dan kolonisasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "326",
+    "subject": "Perbudakan dan emansipasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "327",
+    "subject": "Hubungan internasional",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "328",
+    "subject": "Proses legislatif",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "329",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "330",
+    "subject": "Ekonomi",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "331",
+    "subject": "Ekonomi ketenagakerjaan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "332",
+    "subject": "Ekonomi keuangan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "333",
+    "subject": "Ekonomi tanah dan energi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "334",
+    "subject": "Koperasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "335",
+    "subject": "Sosialisme dan sistem terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "336",
+    "subject": "Keuangan publik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "337",
+    "subject": "Ekonomi internasional",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "338",
+    "subject": "Produksi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "339",
+    "subject": "Makroekonomi dan topik terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "340",
+    "subject": "Hukum",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "341",
+    "subject": "Hukum bangsa-bangsa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "342",
+    "subject": "Hukum konstitusional dan administratif",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "343",
+    "subject": "Hukum militer, pajak, perdagangan & industri",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "344",
+    "subject": "Hukum ketenagakerjaan, sosial, pendidikan & budaya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "345",
+    "subject": "Hukum pidana",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "346",
+    "subject": "Hukum perdata",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "347",
+    "subject": "Prosedur dan pengadilan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "348",
+    "subject": "Hukum, peraturan, kasus",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "349",
+    "subject": "Hukum yurisdiksi & wilayah tertentu",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "350",
+    "subject": "Administrasi publik & ilmu kemiliteran",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "351",
+    "subject": "Administrasi publik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "352",
+    "subject": "Pertimbangan umum administrasi publik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "353",
+    "subject": "Bidang spesifik administrasi publik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "354",
+    "subject": "Administrasi ekonomi & lingkungan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "355",
+    "subject": "Ilmu kemiliteran",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "356",
+    "subject": "Pasukan darat & peperangan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "357",
+    "subject": "Pasukan berkuda & peperangan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "358",
+    "subject": "Pasukan udara & pasukan khusus lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "359",
+    "subject": "Pasukan laut dan peperangan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "360",
+    "subject": "Masalah sosial & layanan sosial",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "361",
+    "subject": "Masalah dan layanan sosial",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "362",
+    "subject": "Masalah dan layanan sosial untuk kelompok",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "363",
+    "subject": "Masalah dan layanan sosial lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "364",
+    "subject": "Kriminologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "365",
+    "subject": "Lembaga pidana dan terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "366",
+    "subject": "Asosiasi rahasia dan perkumpulan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "367",
+    "subject": "Klub umum",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "368",
+    "subject": "Asuransi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "369",
+    "subject": "Asosiasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "370",
+    "subject": "Pendidikan",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "371",
+    "subject": "Sekolah dan kegiatannya; pendidikan khusus",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "372",
+    "subject": "Pendidikan dasar (Pendidikan dasar)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "373",
+    "subject": "Pendidikan menengah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "374",
+    "subject": "Pendidikan dewasa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "375",
+    "subject": "Kurikulum",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "376",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "377",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "378",
+    "subject": "Pendidikan tinggi (Pendidikan tersier)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "379",
+    "subject": "Isu kebijakan publik dalam pendidikan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "380",
+    "subject": "Perdagangan, komunikasi & transportasi",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "381",
+    "subject": "Perdagangan (Perdagangan)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "382",
+    "subject": "Perdagangan internasional (Perdagangan luar negeri)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "383",
+    "subject": "Komunikasi pos",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "384",
+    "subject": "Komunikasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "385",
+    "subject": "Transportasi kereta api",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "386",
+    "subject": "Transportasi perairan dalam dan feri",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "387",
+    "subject": "Transportasi air, udara, angkasa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "388",
+    "subject": "Transportasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "389",
+    "subject": "Metrologi dan standardisasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "390",
+    "subject": "Adat istiadat, etika & folklor",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "391",
+    "subject": "Kostum dan penampilan pribadi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "392",
+    "subject": "Adat siklus kehidupan dan kehidupan domestik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "393",
+    "subject": "Adat kematian",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "394",
+    "subject": "Adat umum",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "395",
+    "subject": "Etika (Tata krama)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "396",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "397",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "398",
+    "subject": "Folklor",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "399",
+    "subject": "Adat perang dan diplomatik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "400",
+    "subject": "Bahasa",
+    "description": "Kelas Utama",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "401",
+    "subject": "Filsafat dan teori; bahasa internasional",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "402",
+    "subject": "Aneka ragam",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "403",
+    "subject": "Kamus & ensiklopedia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "404",
+    "subject": "Topik khusus bahasa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "405",
+    "subject": "Terbitan berseri",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "406",
+    "subject": "Organisasi dan manajemen",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "407",
+    "subject": "Pendidikan, penelitian, topik terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "408",
+    "subject": "Kelompok orang",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "409",
+    "subject": "Perlakuan geografis dan biografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "410",
+    "subject": "Linguistik",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "411",
+    "subject": "Sistem penulisan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "412",
+    "subject": "Etimologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "413",
+    "subject": "Kamus",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "414",
+    "subject": "Fonologi & fonetik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "415",
+    "subject": "Tata bahasa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "416",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "417",
+    "subject": "Dialektologi dan linguistik historis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "418",
+    "subject": "Linguistik terapan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "419",
+    "subject": "Bahasa isyarat",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "420",
+    "subject": "Bahasa Inggris & Bahasa Inggris Kuno",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "421",
+    "subject": "Sistem penulisan, fonologi, fonetik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "422",
+    "subject": "Etimologi Bahasa Inggris standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "423",
+    "subject": "Kamus Bahasa Inggris standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "424",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "425",
+    "subject": "Tata bahasa Bahasa Inggris standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "426",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "427",
+    "subject": "Variasi bahasa Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "428",
+    "subject": "Penggunaan Bahasa Inggris standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "429",
+    "subject": "Bahasa Inggris Kuno (Anglo-Saxon)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "430",
+    "subject": "Bahasa Jerman & bahasa terkait",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "431",
+    "subject": "Sistem penulisan, fonologi, fonetik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "432",
+    "subject": "Etimologi Bahasa Jerman standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "433",
+    "subject": "Kamus Bahasa Jerman standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "434",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "435",
+    "subject": "Tata bahasa Bahasa Jerman standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "436",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "437",
+    "subject": "Variasi bahasa Jerman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "438",
+    "subject": "Penggunaan Bahasa Jerman standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "439",
+    "subject": "Bahasa Jermanik lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "440",
+    "subject": "Bahasa Prancis & bahasa terkait",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "441",
+    "subject": "Sistem penulisan, fonologi, fonetik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "442",
+    "subject": "Etimologi Bahasa Prancis standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "443",
+    "subject": "Kamus Bahasa Prancis standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "444",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "445",
+    "subject": "Tata bahasa Bahasa Prancis standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "446",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "447",
+    "subject": "Variasi bahasa Prancis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "448",
+    "subject": "Penggunaan Bahasa Prancis standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "449",
+    "subject": "Oksitan, Katalan, Franco-Provençal",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "450",
+    "subject": "Bahasa Italia, Rumania & bahasa terkait",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "451",
+    "subject": "Sistem penulisan, fonologi, fonetik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "452",
+    "subject": "Etimologi Bahasa Italia standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "453",
+    "subject": "Kamus Bahasa Italia standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "454",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "455",
+    "subject": "Tata bahasa Bahasa Italia standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "456",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "457",
+    "subject": "Variasi bahasa Italia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "458",
+    "subject": "Penggunaan Bahasa Italia standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "459",
+    "subject": "Rumania, Rhaetian, Sardinia, Korsika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "460",
+    "subject": "Bahasa Spanyol, Portugis, Galisia",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "461",
+    "subject": "Sistem penulisan, fonologi, fonetik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "462",
+    "subject": "Etimologi Bahasa Spanyol standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "463",
+    "subject": "Kamus Bahasa Spanyol standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "464",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "465",
+    "subject": "Tata bahasa Bahasa Spanyol standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "466",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "467",
+    "subject": "Variasi bahasa Spanyol",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "468",
+    "subject": "Penggunaan Bahasa Spanyol standar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "469",
+    "subject": "Portugis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "470",
+    "subject": "Bahasa Latin & bahasa Italik",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "471",
+    "subject": "Sistem penulisan, fonologi, fonetik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "472",
+    "subject": "Etimologi Latin klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "473",
+    "subject": "Kamus Latin klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "474",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "475",
+    "subject": "Tata bahasa Latin klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "476",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "477",
+    "subject": "Latin Kuno, pascaklasik, Latin Vulgar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "478",
+    "subject": "Penggunaan Latin klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "479",
+    "subject": "Bahasa Italik lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "480",
+    "subject": "Bahasa Yunani Klasik & modern",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "481",
+    "subject": "Sistem penulisan, fonologi, fonetik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "482",
+    "subject": "Etimologi Yunani klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "483",
+    "subject": "Kamus Yunani klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "484",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "485",
+    "subject": "Tata bahasa Yunani klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "486",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "487",
+    "subject": "Yunani praklasik dan pascaklasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "488",
+    "subject": "Penggunaan Yunani klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "489",
+    "subject": "Bahasa Helenik lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "490",
+    "subject": "Bahasa-bahasa lain",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "491",
+    "subject": "Bahasa Indo-Eropa Timur dan Keltik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "492",
+    "subject": "Bahasa Afro-Asia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "493",
+    "subject": "Bahasa Afro-Asia Non-Semitik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "494",
+    "subject": "Altaik, Uralik, Hiperborea & Dravidia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "495",
+    "subject": "Bahasa Asia timur dan tenggara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "496",
+    "subject": "Bahasa-bahasa Afrika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "497",
+    "subject": "Bahasa asli Amerika Utara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "498",
+    "subject": "Bahasa asli Amerika Selatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499",
+    "subject": "Bahasa non-Austronesia dari Oceania, bahasa Austronesia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.221",
+    "subject": "Bahasa Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.221 1",
+    "subject": "Sistem tulisan, fonologi, fonetik bahasa Indonesia baku",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.221 2",
+    "subject": "Etimologi bahasa Indonesia baku",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.221 3",
+    "subject": "Kamus bahasa Indonesia baku",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.221 5",
+    "subject": "Tata bahasa Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.221 7",
+    "subject": "Variasi historis dan geografis bahasa Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.221 8",
+    "subject": "Pemakaian bahasa Indonesia baku (Linguistik preskriptif)",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.222",
+    "subject": "Bahasa Jawa (termasuk Bahasa Betawi)",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.223",
+    "subject": "Bahasa-bahasa Malayo-Polynesia di Jawa dan Bali",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.223 2",
+    "subject": "Bahasa Sunda",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.223 4",
+    "subject": "Bahasa Madura",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.223 8",
+    "subject": "Bahasa Bali",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.224",
+    "subject": "Bahasa-bahasa Malayo-Polynesia di Sumatra",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.224 2",
+    "subject": "Bahasa Aceh",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.224 4",
+    "subject": "Bahasa Minangkabau",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.224 6",
+    "subject": "Bahasa-bahasa Batak",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.224 8",
+    "subject": "Bahasa Lampung",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.225",
+    "subject": "Bahasa-bahasa Malayo-Polynesia di Kalimantan",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.225 6",
+    "subject": "Bahasa Banjar",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.226",
+    "subject": "Bahasa-bahasa Malayo-Polynesia di Sulawesi",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.226 2",
+    "subject": "Bahasa Bugis",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.226 4",
+    "subject": "Bahasa Makasar",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.227",
+    "subject": "Bahasa-bahasa Malayo-Polynesia di Maluku Selatan, Nusa Tenggara",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "499.5",
+    "subject": "Bahasa-bahasa di Papua",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "500",
+    "subject": "Ilmu pengetahuan",
+    "description": "Kelas Utama",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "501",
+    "subject": "Filsafat dan teori",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "502",
+    "subject": "Aneka ragam",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "503",
+    "subject": "Kamus & ensiklopedia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "504",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "505",
+    "subject": "Terbitan berseri",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "506",
+    "subject": "Organisasi dan manajemen",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "507",
+    "subject": "Pendidikan, penelitian, topik terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "508",
+    "subject": "Sejarah alam",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "509",
+    "subject": "Sejarah, perlakuan geografis, biografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "510",
+    "subject": "Matematika",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "511",
+    "subject": "Prinsip umum matematika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "512",
+    "subject": "Aljabar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "513",
+    "subject": "Aritmatika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "514",
+    "subject": "Topologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "515",
+    "subject": "Analisis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "516",
+    "subject": "Geometri",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "517",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "518",
+    "subject": "Analisis numerik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "519",
+    "subject": "Probabilitas dan matematika terapan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "520",
+    "subject": "Astronomi",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "521",
+    "subject": "Mekanika langit",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "522",
+    "subject": "Teknik, peralatan & materi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "523",
+    "subject": "Benda langit dan fenomena spesifik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "524",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "525",
+    "subject": "Bumi (Geografi astronomi)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "526",
+    "subject": "Geografi matematika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "527",
+    "subject": "Navigasi langit",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "528",
+    "subject": "Efemeris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "529",
+    "subject": "Kronologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "530",
+    "subject": "Fisika",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "531",
+    "subject": "Mekanika klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "532",
+    "subject": "Mekanika fluida",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "533",
+    "subject": "Pneumatik (Mekanika gas)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "534",
+    "subject": "Suara dan getaran terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "535",
+    "subject": "Cahaya dan radiasi terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "536",
+    "subject": "Panas",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "537",
+    "subject": "Listrik dan elektronika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "538",
+    "subject": "Magnetisme",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "539",
+    "subject": "Fisika modern",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "540",
+    "subject": "Kimia",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "541",
+    "subject": "Kimia fisik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "542",
+    "subject": "Teknik, peralatan & materi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "543",
+    "subject": "Kimia analitik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "544",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "545",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "546",
+    "subject": "Kimia anorganik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "547",
+    "subject": "Kimia organik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "548",
+    "subject": "Kristalografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "549",
+    "subject": "Mineralogi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "550",
+    "subject": "Ilmu bumi & geologi",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "551",
+    "subject": "Geologi, hidrologi, meteorologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "552",
+    "subject": "Petrologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "553",
+    "subject": "Geologi ekonomi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "554",
+    "subject": "Ilmu bumi Eropa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "555",
+    "subject": "Ilmu bumi Asia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "556",
+    "subject": "Ilmu bumi Afrika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "557",
+    "subject": "Ilmu bumi Amerika Utara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "558",
+    "subject": "Ilmu bumi Amerika Selatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "559",
+    "subject": "Ilmu bumi wilayah lain",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "560",
+    "subject": "Fosil & kehidupan prasejarah",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "561",
+    "subject": "Paleobotani; mikroorganisme fosil",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "562",
+    "subject": "Invertebrata fosil",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "563",
+    "subject": "Invertebrata fosil laut & tepi pantai",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "564",
+    "subject": "Moluska fosil & Moluskoid",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "565",
+    "subject": "Arthropoda fosil",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "566",
+    "subject": "Chordata fosil",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "567",
+    "subject": "Vertebrata berdarah dingin fosil",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "568",
+    "subject": "Aves fosil (burung)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "569",
+    "subject": "Mamalia fosil",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "570",
+    "subject": "Biologi",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "571",
+    "subject": "Fisiologi & subjek terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "572",
+    "subject": "Biokimia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "573",
+    "subject": "Sistem fisiologis spesifik pada hewan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "574",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "575",
+    "subject": "Bagian spesifik & sistem pada tumbuhan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "576",
+    "subject": "Genetika dan evolusi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "577",
+    "subject": "Ekologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "578",
+    "subject": "Sejarah alam organisme",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "579",
+    "subject": "Mikroorganisme, jamur & alga",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "580",
+    "subject": "Tumbuhan (Botani)",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "581",
+    "subject": "Topik spesifik dalam sejarah alam tumbuhan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "582",
+    "subject": "Tumbuhan terkenal karena karakteristik & bunga",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "583",
+    "subject": "Eudikot dan Ceratophyllales",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "584",
+    "subject": "Monokot, Chloranthales, magnoliid",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "585",
+    "subject": "Pinophyta",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "586",
+    "subject": "Cryptogamia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "587",
+    "subject": "Pteridophyta",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "588",
+    "subject": "Bryophyta",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "589",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "590",
+    "subject": "Hewan (Zoologi)",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "591",
+    "subject": "Topik spesifik dalam sejarah alam hewan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "592",
+    "subject": "Invertebrata",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "593",
+    "subject": "Invertebrata laut & tepi pantai",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "594",
+    "subject": "Moluska dan Moluskoid",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "595",
+    "subject": "Arthropoda",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "596",
+    "subject": "Chordata",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "597",
+    "subject": "Vertebrata berdarah dingin",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "598",
+    "subject": "Aves (burung)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "599",
+    "subject": "Mamalia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "600",
+    "subject": "Teknologi",
+    "description": "Kelas Utama",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "601",
+    "subject": "Filsafat dan teori",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "602",
+    "subject": "Aneka ragam",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "603",
+    "subject": "Kamus, ensiklopedia, konkordansi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "604",
+    "subject": "Gambar teknis, bahan berbahaya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "605",
+    "subject": "Terbitan berseri",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "606",
+    "subject": "Organisasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "607",
+    "subject": "Pendidikan, penelitian, topik terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "608",
+    "subject": "Paten",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "609",
+    "subject": "Sejarah, perlakuan geografis, biografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "610",
+    "subject": "Kedokteran & kesehatan",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "611",
+    "subject": "Anatomi manusia, sitologi, histologi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "612",
+    "subject": "Fisiologi manusia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "613",
+    "subject": "Kesehatan pribadi & keselamatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "614",
+    "subject": "Kedokteran forensik; insiden penyakit",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "615",
+    "subject": "Farmakologi dan terapeutik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "616",
+    "subject": "Penyakit",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "617",
+    "subject": "Bedah & spesialisasi medis terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "618",
+    "subject": "Ginekologi, obstetri, pediatri, geriatri",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "619",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "620",
+    "subject": "Teknik",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "621",
+    "subject": "Fisika terapan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "622",
+    "subject": "Pertambangan dan operasi terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "623",
+    "subject": "Teknik militer dan kelautan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "624",
+    "subject": "Teknik sipil",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "625",
+    "subject": "Teknik kereta api dan jalan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "626",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "627",
+    "subject": "Teknik hidrolik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "628",
+    "subject": "Teknik lingkungan & sanitasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "629",
+    "subject": "Cabang teknik lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "630",
+    "subject": "Pertanian",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "631",
+    "subject": "Teknik, peralatan & materi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "632",
+    "subject": "Cedera tumbuhan, penyakit, hama",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "633",
+    "subject": "Tanaman ladang dan perkebunan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "634",
+    "subject": "Kebun buah-buahan, buah-buahan, kehutanan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "635",
+    "subject": "Tanaman kebun (Hortikultura)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "636",
+    "subject": "Peternakan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "637",
+    "subject": "Pengolahan susu dan produk terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "638",
+    "subject": "Budidaya serangga",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "639",
+    "subject": "Berburu, memancing & konservasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "640",
+    "subject": "Manajemen rumah tangga & keluarga",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "641",
+    "subject": "Makanan dan minuman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "642",
+    "subject": "Jamuan makan dan layanan meja",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "643",
+    "subject": "Perumahan dan perlengkapan rumah tangga",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "644",
+    "subject": "Utilitas rumah tangga",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "645",
+    "subject": "Perlengkapan rumah tangga",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "646",
+    "subject": "Menjahit, pakaian & kehidupan pribadi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "647",
+    "subject": "Manajemen rumah tangga publik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "648",
+    "subject": "Tata rumah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "649",
+    "subject": "Pengasuhan anak & perawatan orang di rumah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "650",
+    "subject": "Manajemen & hubungan masyarakat",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "651",
+    "subject": "Layanan kantor",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "652",
+    "subject": "Proses komunikasi tertulis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "653",
+    "subject": "Stenografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "654",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "655",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "656",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "657",
+    "subject": "Akuntansi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "658",
+    "subject": "Manajemen umum",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "659",
+    "subject": "Periklanan dan hubungan masyarakat",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "660",
+    "subject": "Teknik kimia",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "661",
+    "subject": "Teknologi bahan kimia industri",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "662",
+    "subject": "Bahan peledak, bahan bakar & produk terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "663",
+    "subject": "Teknologi minuman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "664",
+    "subject": "Teknologi pangan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "665",
+    "subject": "Minyak industri, lemak, lilin & gas",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "666",
+    "subject": "Teknologi keramik & terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "667",
+    "subject": "Teknologi pembersihan, warna & pelapisan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "668",
+    "subject": "Teknologi produk organik lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "669",
+    "subject": "Metalurgi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "670",
+    "subject": "Manufaktur",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "671",
+    "subject": "Kerja logam & produk logam primer",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "672",
+    "subject": "Besi, baja, paduan besi lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "673",
+    "subject": "Logam non-besi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "674",
+    "subject": "Pengolahan kayu, produk kayu, gabus",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "675",
+    "subject": "Pengolahan kulit dan bulu",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "676",
+    "subject": "Teknologi pulp dan kertas",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "677",
+    "subject": "Tekstil",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "678",
+    "subject": "Elastomer dan produk elastomer",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "679",
+    "subject": "Produk bahan spesifik lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "680",
+    "subject": "Manufaktur untuk kegunaan spesifik",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "681",
+    "subject": "Instrumen presisi dan perangkat lain",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "682",
+    "subject": "Kerja tempa kecil (Pandai besi)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "683",
+    "subject": "Perangkat keras, senjata & peralatan rumah tangga",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "684",
+    "subject": "Perlengkapan dan bengkel rumah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "685",
+    "subject": "Barang kulit, bulu & terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "686",
+    "subject": "Percetakan dan kegiatan terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "687",
+    "subject": "Pakaian dan aksesori",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "688",
+    "subject": "Produk akhir lainnya & kemasan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "689",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "690",
+    "subject": "Konstruksi bangunan",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "691",
+    "subject": "Bahan bangunan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "692",
+    "subject": "Praktik konstruksi tambahan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "693",
+    "subject": "Bahan & tujuan spesifik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "694",
+    "subject": "Konstruksi kayu",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "695",
+    "subject": "Penutup atap",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "696",
+    "subject": "Utilitas",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "697",
+    "subject": "Pemanasan, ventilasi & AC",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "698",
+    "subject": "Penyelesaian detail",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "699",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "700",
+    "subject": "Seni & rekreasi",
+    "description": "Kelas Utama",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "701",
+    "subject": "Filsafat seni halus & dekoratif",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "702",
+    "subject": "Aneka ragam seni halus dan dekoratif",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "703",
+    "subject": "Kamus seni halus & dekoratif",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "704",
+    "subject": "Topik khusus dalam seni halus dan dekoratif",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "705",
+    "subject": "Terbitan berseri seni halus & dekoratif",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "706",
+    "subject": "Organisasi & manajemen",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "707",
+    "subject": "Pendidikan, penelitian & topik terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "708",
+    "subject": "Galeri, museum & koleksi pribadi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "709",
+    "subject": "Sejarah, perlakuan geografis, biografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "710",
+    "subject": "Perencanaan wilayah & arsitektur lanskap",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "711",
+    "subject": "Perencanaan wilayah (Seni sipil)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "712",
+    "subject": "Arsitektur lanskap (Desain lanskap)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "713",
+    "subject": "Arsitektur lanskap jalan raya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "714",
+    "subject": "Fitur air dalam arsitektur lanskap",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "715",
+    "subject": "Tumbuhan berkayu dalam arsitektur lanskap",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "716",
+    "subject": "Tumbuhan herba dalam arsitektur lanskap",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "717",
+    "subject": "Struktur dalam arsitektur lanskap",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "718",
+    "subject": "Desain lanskap pemakaman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "719",
+    "subject": "Lanskap alami",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "720",
+    "subject": "Arsitektur",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "721",
+    "subject": "Bahan dan struktur arsitektural",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "722",
+    "subject": "Arsitektur dari zaman terawal sampai sekitar 300",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "723",
+    "subject": "Arsitektur dari sekitar 300 sampai 1399",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "724",
+    "subject": "Arsitektur dari 1400",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "725",
+    "subject": "Struktur publik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "726",
+    "subject": "Bangunan untuk tujuan keagamaan dan terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "727",
+    "subject": "Bangunan untuk pendidikan & penelitian",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "728",
+    "subject": "Bangunan residensial dan terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "729",
+    "subject": "Desain & dekorasi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "730",
+    "subject": "Patung, keramik & kerja logam",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "731",
+    "subject": "Proses, bentuk, subjek patung",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "732",
+    "subject": "Patung sampai sekitar 500",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "733",
+    "subject": "Patung Yunani, Etruska, Romawi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "734",
+    "subject": "Patung dari sekitar 500 sampai 1399",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "735",
+    "subject": "Patung dari 1400",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "736",
+    "subject": "Ukiran dan ukiran",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "737",
+    "subject": "Numismatik dan sigilografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "738",
+    "subject": "Seni keramik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "739",
+    "subject": "Kerja logam seni",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "740",
+    "subject": "Desain & seni terkait",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "741",
+    "subject": "Gambar dan gambar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "742",
+    "subject": "Perspektif dalam gambar",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "743",
+    "subject": "Gambar dan gambar menurut subjek",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "744",
+    "subject": "Desain komunikasi, desain visual, desain grafis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "745",
+    "subject": "Seni dekoratif",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "746",
+    "subject": "Seni tekstil",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "747",
+    "subject": "Dekorasi interior",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "748",
+    "subject": "Kaca",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "749",
+    "subject": "Furnitur dan aksesori",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "750",
+    "subject": "Lukisan",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "751",
+    "subject": "Teknik, peralatan, materi & bentuk",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "752",
+    "subject": "Warna",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "753",
+    "subject": "Simbolisme, alegori, mitologi, legenda",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "754",
+    "subject": "Lukisan genre",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "755",
+    "subject": "Agama",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "756",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "757",
+    "subject": "Figur manusia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "758",
+    "subject": "Alam, pemandangan kota & subjek lain",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "759",
+    "subject": "Sejarah, perlakuan geografis, biografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "760",
+    "subject": "Seni cetak & cetakan",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "761",
+    "subject": "Proses relief (Cetak blok)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "762",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "763",
+    "subject": "Proses litografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "764",
+    "subject": "Kromolitografi dan serigrafi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "765",
+    "subject": "Ukiran logam",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "766",
+    "subject": "Mezzotint, aquatint, proses terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "767",
+    "subject": "Etching dan drypoint",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "768",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "769",
+    "subject": "Cetakan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "770",
+    "subject": "Fotografi, seni komputer, film, video",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "771",
+    "subject": "Teknik, peralatan & materi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "772",
+    "subject": "Proses garam logam",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "773",
+    "subject": "Proses pigmen pencetakan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "774",
+    "subject": "Holografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "775",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "776",
+    "subject": "Seni komputer (Seni digital)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "777",
+    "subject": "Sinematografi dan videografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "778",
+    "subject": "Bidang & jenis fotografi spesifik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "779",
+    "subject": "Gambar fotografi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "780",
+    "subject": "Musik",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "781",
+    "subject": "Prinsip umum dan bentuk musik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "782",
+    "subject": "Musik vokal",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "783",
+    "subject": "Musik untuk suara tunggal",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "784",
+    "subject": "Instrumen & ansambel instrumental",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "785",
+    "subject": "Ansambel dengan satu instrumen per bagian",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "786",
+    "subject": "Instrumen keyboard & lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "787",
+    "subject": "Instrumen bertali (Chordophone)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "788",
+    "subject": "Instrumen tiup (Aerophone)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "789",
+    "subject": "(Nomor opsional)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "790",
+    "subject": "Olahraga, permainan & hiburan",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "791",
+    "subject": "Pertunjukan publik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "792",
+    "subject": "Pertunjukan panggung",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "793",
+    "subject": "Permainan dalam ruangan dan hiburan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "794",
+    "subject": "Permainan keterampilan dalam ruangan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "795",
+    "subject": "Permainan peluang",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "796",
+    "subject": "Olahraga dan permainan luar ruangan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "797",
+    "subject": "Olahraga air dan udara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "798",
+    "subject": "Olahraga berkuda dan pacuan hewan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "799",
+    "subject": "Memancing, berburu, menembak",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "800",
+    "subject": "Sastra",
+    "description": "Kelas Utama",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "801",
+    "subject": "Filsafat dan teori",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "802",
+    "subject": "Aneka ragam",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "803",
+    "subject": "Kamus & ensiklopedia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "804",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "805",
+    "subject": "Terbitan berseri",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "806",
+    "subject": "Organisasi dan manajemen",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "807",
+    "subject": "Pendidikan, penelitian, topik terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "808",
+    "subject": "Retorika & koleksi sastra",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "809",
+    "subject": "Sejarah, deskripsi & kritik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "810",
+    "subject": "Sastra Amerika dalam Bahasa Inggris",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "811",
+    "subject": "Puisi Amerika dalam Bahasa Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "812",
+    "subject": "Drama Amerika dalam Bahasa Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "813",
+    "subject": "Fiksi Amerika dalam Bahasa Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "814",
+    "subject": "Esai Amerika dalam Bahasa Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "815",
+    "subject": "Pidato Amerika dalam Bahasa Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "816",
+    "subject": "Surat Amerika dalam Bahasa Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "817",
+    "subject": "Humor dan satira Amerika dalam Bahasa Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "818",
+    "subject": "Tulisan lainnya Amerika dalam Bahasa Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "819",
+    "subject": "(Nomor opsional)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "820",
+    "subject": "Sastra Inggris & Bahasa Inggris Kuno",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "821",
+    "subject": "Puisi Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "822",
+    "subject": "Drama Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "823",
+    "subject": "Fiksi Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "824",
+    "subject": "Esai Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "825",
+    "subject": "Pidato Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "826",
+    "subject": "Surat Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "827",
+    "subject": "Humor dan satira Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "828",
+    "subject": "Tulisan lainnya Inggris",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "829",
+    "subject": "Sastra Bahasa Inggris Kuno (Anglo-Saxon)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "830",
+    "subject": "Sastra Jerman & terkait",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "831",
+    "subject": "Puisi Jerman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "832",
+    "subject": "Drama Jerman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "833",
+    "subject": "Fiksi Jerman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "834",
+    "subject": "Esai Jerman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "835",
+    "subject": "Pidato Jerman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "836",
+    "subject": "Surat Jerman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "837",
+    "subject": "Humor dan satira Jerman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "838",
+    "subject": "Tulisan lainnya Jerman",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "839",
+    "subject": "Sastra Jermanik lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "840",
+    "subject": "Sastra Prancis & terkait",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "841",
+    "subject": "Puisi Prancis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "842",
+    "subject": "Drama Prancis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "843",
+    "subject": "Fiksi Prancis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "844",
+    "subject": "Esai Prancis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "845",
+    "subject": "Pidato Prancis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "846",
+    "subject": "Surat Prancis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "847",
+    "subject": "Humor dan satira Prancis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "848",
+    "subject": "Tulisan lainnya Prancis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "849",
+    "subject": "Sastra Oksitan & Katalan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "850",
+    "subject": "Sastra Italia, Rumania & terkait",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "851",
+    "subject": "Puisi Italia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "852",
+    "subject": "Drama Italia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "853",
+    "subject": "Fiksi Italia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "854",
+    "subject": "Esai Italia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "855",
+    "subject": "Pidato Italia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "856",
+    "subject": "Surat Italia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "857",
+    "subject": "Humor dan satira Italia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "858",
+    "subject": "Tulisan lainnya Italia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "859",
+    "subject": "Sastra Rumania & terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "860",
+    "subject": "Sastra Spanyol, Portugis, Galisia",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "861",
+    "subject": "Puisi Spanyol",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "862",
+    "subject": "Drama Spanyol",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "863",
+    "subject": "Fiksi Spanyol",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "864",
+    "subject": "Esai Spanyol",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "865",
+    "subject": "Pidato Spanyol",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "866",
+    "subject": "Surat Spanyol",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "867",
+    "subject": "Humor dan satira Spanyol",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "868",
+    "subject": "Tulisan lainnya Spanyol",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "869",
+    "subject": "Sastra Portugis dan Galisia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "870",
+    "subject": "Sastra Latin & bahasa Italik",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "871",
+    "subject": "Puisi Latin",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "872",
+    "subject": "Puisi dan drama Latin",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "873",
+    "subject": "Puisi epik dan fiksi Latin",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "874",
+    "subject": "Puisi lirik Latin",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "875",
+    "subject": "Pidato Latin",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "876",
+    "subject": "Surat Latin",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "877",
+    "subject": "Humor dan satira Latin",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "878",
+    "subject": "Tulisan lainnya Latin",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "879",
+    "subject": "Sastra bahasa Italik lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "880",
+    "subject": "Sastra Yunani Klasik & modern",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "881",
+    "subject": "Puisi Yunani Klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "882",
+    "subject": "Puisi dan drama Yunani Klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "883",
+    "subject": "Puisi epik dan fiksi Yunani Klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "884",
+    "subject": "Puisi lirik Yunani Klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "885",
+    "subject": "Pidato Yunani Klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "886",
+    "subject": "Surat Yunani Klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "887",
+    "subject": "Humor dan satira Yunani Klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "888",
+    "subject": "Tulisan lainnya Yunani Klasik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "889",
+    "subject": "Sastra Yunani modern",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "890",
+    "subject": "Sastra lainnya",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "891",
+    "subject": "Sastra Indo-Eropa Timur dan Keltik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "892",
+    "subject": "Sastra Afro-Asia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "893",
+    "subject": "Sastra Afro-Asia Non-Semitik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "894",
+    "subject": "Altaik, Uralik, Hiperborea & Dravidia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "895",
+    "subject": "Sastra Asia Timur dan Tenggara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "896",
+    "subject": "Sastra Afrika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "897",
+    "subject": "Sastra asli Amerika Utara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "898",
+    "subject": "Sastra asli Amerika Selatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899",
+    "subject": "Sastra bahasa non-Austronesia dari Oceania, bahasa Austronesia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.221",
+    "subject": "Kesusastraan Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.221 1",
+    "subject": "Puisi Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.221 2",
+    "subject": "Drama Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.221 3",
+    "subject": "Fiksi Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.221 4",
+    "subject": "Esai Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.221 5",
+    "subject": "Pidato Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.221 6",
+    "subject": "Surat-surat Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.221 7",
+    "subject": "Humor dan satire Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.221 8",
+    "subject": "Bunga rampai bahasa Indonesia",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.222",
+    "subject": "Kesusastraan Jawa (termasuk Kesusastraan Betawi)",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.223",
+    "subject": "Kesusastraan Malayo-Polynesia di Jawa dan Bali",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.223 2",
+    "subject": "Kesusastraan Sunda",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.223 4",
+    "subject": "Kesusastraan Madura",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.223 8",
+    "subject": "Kesusastraan Bali",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.224",
+    "subject": "Kesusastraan Malayo-Polynesia di Sumatra",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.224 2",
+    "subject": "Kesusastraan Aceh",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.224 4",
+    "subject": "Kesusastraan Minangkabau",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.224 6",
+    "subject": "Kesusastraan Batak",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.224 8",
+    "subject": "Kesusastraan Lampung",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.225",
+    "subject": "Kesusastraan Malayo-Polynesia di Kalimantan",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.225 6",
+    "subject": "Kesusastraan Banjar",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.226",
+    "subject": "Kesusastraan Malayo-Polynesia di Sulawesi",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.226 2",
+    "subject": "Kesusastraan Bugis",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.226 4",
+    "subject": "Kesusastraan Makasar",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.227",
+    "subject": "Kesusastraan Malayo-Polynesia di Maluku Selatan, Nusa Tenggara",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "899.5",
+    "subject": "Kesusastraan di Papua",
+    "description": "Klasifikasi Khusus Indonesia (PNRI)",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "900",
+    "subject": "Sejarah & geografi",
+    "description": "Kelas Utama",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "901",
+    "subject": "Filsafat dan teori sejarah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "902",
+    "subject": "Aneka ragam sejarah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "903",
+    "subject": "Kamus & ensiklopedia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "904",
+    "subject": "Kumpulan catatan peristiwa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "905",
+    "subject": "Terbitan berseri sejarah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "906",
+    "subject": "Organisasi & manajemen",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "907",
+    "subject": "Pendidikan, penelitian & topik terkait",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "908",
+    "subject": "Kelompok orang",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "909",
+    "subject": "Sejarah dunia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "910",
+    "subject": "Geografi & perjalanan",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "911",
+    "subject": "Geografi historis",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "912",
+    "subject": "Peta dan rencana permukaan bumi",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "913",
+    "subject": "Geografi dan perjalanan di dunia kuno",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "914",
+    "subject": "Geografi dan perjalanan di Eropa",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "915",
+    "subject": "Geografi dan perjalanan di Asia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "916",
+    "subject": "Geografi dan perjalanan di Afrika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "917",
+    "subject": "Geografi dan perjalanan di Amerika Utara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "918",
+    "subject": "Geografi dan perjalanan di Amerika Selatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "919",
+    "subject": "Geografi dan perjalanan di wilayah lain",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "920",
+    "subject": "Biografi & silsilah keluarga",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "921",
+    "subject": "(Nomor opsional)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "922",
+    "subject": "(Nomor opsional)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "923",
+    "subject": "(Nomor opsional)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "924",
+    "subject": "(Nomor opsional)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "925",
+    "subject": "(Nomor opsional)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "926",
+    "subject": "(Nomor opsional)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "927",
+    "subject": "(Nomor opsional)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "928",
+    "subject": "(Nomor opsional)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "929",
+    "subject": "Silsilah keluarga, nama & insignia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "930",
+    "subject": "Sejarah dunia kuno (sampai sekitar 499)",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "931",
+    "subject": "Tiongkok sampai 420",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "932",
+    "subject": "Mesir sampai 640",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "933",
+    "subject": "Palestina sampai 70",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "934",
+    "subject": "India sampai 647",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "935",
+    "subject": "Mesopotamia & Dataran Iran sampai 637",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "936",
+    "subject": "Eropa utara & barat Italia sampai sekitar 499",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "937",
+    "subject": "Italia & wilayah sekitarnya sampai 476",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "938",
+    "subject": "Yunani sampai 323",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "939",
+    "subject": "Bagian dunia kuno lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "940",
+    "subject": "Sejarah Eropa",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "941",
+    "subject": "Kepulauan Britania",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "942",
+    "subject": "Inggris dan Wales",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "943",
+    "subject": "Jerman dan Eropa Tengah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "944",
+    "subject": "Prancis dan Monako",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "945",
+    "subject": "Italia, San Marino, Vatikan, Malta",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "946",
+    "subject": "Spanyol, Andorra, Gibraltar, Portugal",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "947",
+    "subject": "Rusia dan Eropa Timur",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "948",
+    "subject": "Skandinavia dan Finlandia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "949",
+    "subject": "Bagian Eropa lainnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "950",
+    "subject": "Sejarah Asia",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "951",
+    "subject": "Tiongkok dan wilayah sekitarnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "952",
+    "subject": "Jepang",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "953",
+    "subject": "Semenanjung Arab dan wilayah sekitarnya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "954",
+    "subject": "India & Asia Selatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "955",
+    "subject": "Iran",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "956",
+    "subject": "Timur Tengah (Timur Dekat)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "957",
+    "subject": "Siberia (Rusia Asia)",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "958",
+    "subject": "Asia Tengah",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "959",
+    "subject": "Asia Tenggara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "960",
+    "subject": "Sejarah Afrika",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "961",
+    "subject": "Tunisia dan Libya",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "962",
+    "subject": "Mesir, Sudan, Sudan Selatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "963",
+    "subject": "Ethiopia dan Eritrea",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "964",
+    "subject": "Maroko, Ceuta, Melilla, Sahara Barat",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "965",
+    "subject": "Aljazair",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "966",
+    "subject": "Afrika Barat dan pulau-pulau lepas pantai",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "967",
+    "subject": "Afrika Tengah dan pulau-pulau lepas pantai",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "968",
+    "subject": "Afrika Selatan & Afrika Selatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "969",
+    "subject": "Pulau-pulau Samudra Hindia Selatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "970",
+    "subject": "Sejarah Amerika Utara",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "971",
+    "subject": "Kanada",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "972",
+    "subject": "Meksiko, Amerika Tengah, Hindia Barat",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "973",
+    "subject": "Amerika Serikat",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "974",
+    "subject": "Amerika Serikat bagian timur laut",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "975",
+    "subject": "Amerika Serikat bagian tenggara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "976",
+    "subject": "Amerika Serikat bagian tengah selatan",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "977",
+    "subject": "Amerika Serikat bagian tengah utara",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "978",
+    "subject": "Amerika Serikat bagian barat",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "979",
+    "subject": "Wilayah Great Basin & Pacific Slope",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "980",
+    "subject": "Sejarah Amerika Selatan",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "981",
+    "subject": "Brasil",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "982",
+    "subject": "Argentina",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "983",
+    "subject": "Chili",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "984",
+    "subject": "Bolivia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "985",
+    "subject": "Peru",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "986",
+    "subject": "Kolombia dan Ekuador",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "987",
+    "subject": "Venezuela",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "988",
+    "subject": "Guyana",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "989",
+    "subject": "Paraguay dan Uruguay",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "990",
+    "subject": "Sejarah wilayah lainnya",
+    "description": "Divisi",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "991",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "992",
+    "subject": "[Tidak ditugaskan]",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "993",
+    "subject": "Selandia Baru",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "994",
+    "subject": "Australia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "995",
+    "subject": "Papua Nugini & Melanesia",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "996",
+    "subject": "Polinesia & pulau-pulau Samudra Pasifik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "997",
+    "subject": "Pulau-pulau Samudra Atlantik",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "998",
+    "subject": "Pulau-pulau Arktik dan Antartika",
+    "description": "Bagian",
+    "status": "published"
+  },
+  {
+    "system": "DDC",
+    "code": "999",
+    "subject": "Dunia ekstraterestrial",
+    "description": "Bagian",
+    "status": "published"
+  }
+]
